@@ -162,7 +162,7 @@ public class GaleriHewan extends JFrame {
                     return label;
                 }
             } catch (IOException ignored) {
-                // Fallback to missing-file placeholder below
+               
             }
         }
 
@@ -264,7 +264,7 @@ public class GaleriHewan extends JFrame {
         try {
             UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
         } catch (Exception ignored) {
-            // Gunakan Look and Feel default jika sistem tidak tersedia
+            
         }
 
         SwingUtilities.invokeLater(() -> {
